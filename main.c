@@ -1,11 +1,19 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
 
 int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
-
-    return 0;
+  float dongia1,dongia2,dongia3,dongia4,dongia5,dongia6,tongtien,kwh;
+  scanf("%f"&kwh);
+  dongia1=1678;
+  dongia2=1734;
+  dongia3=2014
+  dongia4=2536;
+  dongia5=2834
+  dongia6=2927;
+  if(kwh<=50){
+    tongtien=kwh*dongia1;
+  }
+  else {
+    tongtien=50*dongia1+(kwh-50)*dongia2;
+  }
+  return 0;
 }
