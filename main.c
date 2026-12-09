@@ -27,6 +27,6 @@ int main() {
   else {
     tongtien=50*dongia1+(kwh-50)*dongia2+(kwh-100)*dongia3+(kwh-200)*dongia4+(kwh-300)*dongia5+(kwh-400)*dongia6;
   } 
-  print("%d",tongtien);
+  printf("%d",tongtien);
   return 0;
 }
