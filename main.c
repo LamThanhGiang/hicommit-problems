@@ -5,8 +5,10 @@ int main() {
     if (scanf("%lf %lf", &w, &h) != 2) {
         return 0;
     }
-    double h_m = h / 100.0;
-    double bmi = w / (h_m * h_m);
+
+    double hm = h / 100.0;
+    double bmi = w / (hm * hm);
+
     if (bmi < 18.5) {
         printf("UNDERWEIGHT\n");
     } else if (bmi < 25.0) {
