@@ -12,8 +12,11 @@ int main() {
   if(kwh<=50){
     tongtien=kwh*dongia1;
   }
-  else {
+  else if {
     tongtien=50*dongia1+(kwh-50)*dongia2;
+  }
+  else if (kwh<=100){
+    tongtien=50*dongia1+(kwh-50)*dongia2+(kwh-100)*dongia3;
   }
   return 0;
 }
