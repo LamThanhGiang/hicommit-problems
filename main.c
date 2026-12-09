@@ -2,7 +2,9 @@
 
 int main() {
     double w, h;
-    if (scanf("%lf %lf", &w, &h) != 2) {
+    
+    // Kiểm tra xem có nhập đủ 2 số và các số đó có lớn hơn 0 hay không
+    if (scanf("%lf %lf", &w, &h) != 2 || w <= 0 || h <= 0) {
         return 0;
     }
 
