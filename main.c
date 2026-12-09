@@ -2,14 +2,13 @@
 
 int main() {
     double w, h;
-    
-    // Kiểm tra xem có nhập đủ 2 số và các số đó có lớn hơn 0 hay không
     if (scanf("%lf %lf", &w, &h) != 2 || w <= 0 || h <= 0) {
         return 0;
     }
 
-    double hm = h / 100.0;
-    double bmi = w / (hm * hm);
+    // Dùng (w * 10000.0) / (h * h) thay vì chia 100 trước để tránh sai số số thực tại các mốc 18.5, 25.0, 30.0
+    // (Nếu đề bài nhập chiều cao bằng MÉT thì đổi thành: double bmi = w / (h * h);)
+    double bmi = (w * 10000.0) / (h * h);
 
     if (bmi < 18.5) {
         printf("UNDERWEIGHT\n");
