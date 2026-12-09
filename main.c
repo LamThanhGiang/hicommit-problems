@@ -1,8 +1,8 @@
 #include <stdio.h>
 
 int main() {
-  float dongia1,dongia2,dongia3,dongia4,dongia5,dongia6,tongtien,kwh;
-  scanf("%f",&kwh);
+  int dongia1,dongia2,dongia3,dongia4,dongia5,dongia6,tongtien,kwh;
+  scanf("%d",&kwh);
   dongia1=1678;
   dongia2=1734;
   dongia3=2014;
@@ -17,6 +17,9 @@ int main() {
   }
   else if (kwh<=200){
     tongtien=50*dongia1+(kwh-50)*dongia2+(kwh-100)*dongia3;
+  }
+  else if (kwh=300){
+    tongtien=50*dongia1+(kwh-50)*dongia2+(kwh-100)*dongia3+(kwh-200)*dongia4;
   }
   return 0;
 }
