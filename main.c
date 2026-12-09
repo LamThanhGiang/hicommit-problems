@@ -1,7 +1,7 @@
 #include <stdio.h>
 
-int main() { 
-  double w, h;
+int main() {
+    double w, h;
     if (scanf("%lf %lf", &w, &h) != 2) {
         return 0;
     }
@@ -18,5 +18,6 @@ int main() {
     } else {
         printf("OBESE\n");
     }
-  return 0;
+
+    return 0;
 }
