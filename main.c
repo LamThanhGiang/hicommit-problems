@@ -28,7 +28,8 @@ int main(void) {
 
     if (d >= 1 && d <= max_day) {
         printf("VALID\n");
-        printf("INVALID\n");
+    } else {
+        printf("INVALID\n")
     }
 
     return 0;
