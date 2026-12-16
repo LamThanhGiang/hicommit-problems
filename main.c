@@ -1,7 +1,7 @@
 #include <stdio.h>
 int main (){
   long long n;
-  scanf("%lld",n);
+  scanf("%lld",&n);
   int dem=0;
   do{
    dem++;
