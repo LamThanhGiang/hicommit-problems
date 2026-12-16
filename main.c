@@ -1,9 +1,12 @@
 #include <stdio.h>
 
-int main() {
-  int n,i;
+int main (){
+  int n, i=0;
   scanf("%d",n);
-  scanf("%d",i);
-  for(i=1;i<=n;i++)
+  do{
+   i++;
+    n/=10;
+  }while(n<0);
+  printf("%d",i);
   return 0;
 }
