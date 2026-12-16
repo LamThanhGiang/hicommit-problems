@@ -1,8 +1,8 @@
 #include <stdio.h>
-
 int main (){
-  int n, i=0;
-  scanf("%d",n);
+  long long  n;
+  scanf("%lld",n);
+  int i=0;
   do{
    i++;
     n/=10;
