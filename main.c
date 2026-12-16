@@ -3,8 +3,7 @@
 int main() {
     int a, b;
     scanf("%d ", &a);
-    scanf("%d",&b);
-    a,b=2;{
+    scanf("%d",&b);{
         while (b != 0) {
             int r = a % b;
             a = b;
