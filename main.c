@@ -1,11 +1,16 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
 
 int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
-
+    int a, b;
+    scanf("%d ", &a)
+    scanf("%d",&b)
+    a,b=2;{
+        while (b != 0) {
+            int r = a % b;
+            a = b;
+            b = r;
+        }
+        printf("%d\n", a);
+    }
     return 0;
 }
