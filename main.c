@@ -2,11 +2,13 @@
 int main (){
   long long n;
   scanf("%lld",&n);
-  int dem=0;
-  do{
-   dem++;
-    n/=10;
-  }while(n!=0);
-  printf("%d",dem);
-  return 0;
+  n==1;
+  int sum=0;
+ while (n > 0) {
+            sum += n % 10;
+            n /= 10;
+        }
+        printf("%d", sum);
+    }
+    return 0;
 }
