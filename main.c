@@ -1,12 +1,12 @@
 #include <stdio.h>
 int main (){
-  long long  n;
+  long long n;
   scanf("%lld",n);
-  int i=0;
+  int dem=0;
   do{
-   i++;
+   dem++;
     n/=10;
   }while(n<0);
-  printf("%d",i);
+  printf("%d",dem);
   return 0;
 }
